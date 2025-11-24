@@ -1,5 +1,5 @@
 {
-  "name": "@bankless/onchain-mcp",
+  "name": "@iflow-mcp/onchain-mcp",
   "version": "1.0.6",
   "description": "MCP server for using Bankless Onchain",
   "license": "MIT",

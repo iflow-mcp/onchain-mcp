@@ -1,0 +1,7 @@
+[2025-11-24 16:00:00] [SUCCESS] 获取项目信息: 项目名称=onchain-mcp, Fork地址=https://github.com/iflow-mcp/onchain-mcp, 本地路径=/Users/liuzhi/Desktop/notest-l1/data/onchain-mcp
+[2025-11-24 16:00:00] [SUCCESS] 阅读代码: 项目类型=Node.js, 工具数量=10, 支持协议=stdio, 入口文件=dist/index.js
+[2025-11-24 16:00:00] [SUCCESS] 修改配置文件: 包名从@bankless/onchain-mcp改为@iflow-mcp/onchain-mcp
+[2025-11-24 16:00:00] [SUCCESS] 修复问题: shebang已存在, stdio协议已支持, 依赖完整
+[2025-11-24 16:00:00] [SUCCESS] 构建项目: npm install和npm run build执行成功, dist目录已生成
+[2025-11-24 16:00:00] [SUCCESS] 本地测试: 测试通过, 成功检测到10个工具, MCP服务器正常启动
+[2025-11-24 16:00:00] [IN_PROGRESS] 创建分支: 开始创建并推送iflow分支
